@@ -1,6 +1,6 @@
 import type { WalletGuardName } from '#universal/wallet-guards.ts'
 import type { JsonSchemaToolDescriptor } from '@cloudflare/codemode'
-import { z, type ZodType } from 'zod'
+import { z } from 'zod'
 import type { PermissionString, RoleName } from '#universal/permissions.ts'
 import type { SurfacePermission } from '#worker/authorization/authorize.ts'
 import type { FeatureFlagKey } from '#universal/feature-flags/registry.ts'
@@ -67,8 +67,10 @@ type CapabilityContextRunsPolicy = 'allow' | 'deny'
 
 export type CapabilityJsonSchema = JsonSchemaToolDescriptor['inputSchema']
 
-// Capability authors may provide Zod or raw JSON Schema.
-export type CapabilitySchemaDefinition = CapabilityJsonSchema | ZodType
+// Capability authors may provide Zod or raw JSON Schema. `$ZodType` is the small
+// base of every schema. Comparing each one with `ZodType` and all of its methods
+// made 44% of the types in this project.
+export type CapabilitySchemaDefinition = CapabilityJsonSchema | z.core.$ZodType
 
 type CapabilitySource = 'builtin' | 'mcp-server'
 
@@ -80,8 +82,9 @@ type CapabilityMcpServerMetadata = {
 	toolName: string
 }
 
-export type InferCapabilitySchema<TSchema> =
-	TSchema extends ZodType<infer TOutput> ? TOutput : Record<string, unknown>
+export type InferCapabilitySchema<TSchema> = TSchema extends z.core.$ZodType
+	? z.output<TSchema>
+	: Record<string, unknown>
 
 // Authoring-time shape before schemas are normalized to JSON Schema.
 export type CapabilityDefinition<
