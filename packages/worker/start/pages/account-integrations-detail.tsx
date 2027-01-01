@@ -203,12 +203,12 @@ const builtInIndicatorCss: CSSObject = {
 	cursor: 'help',
 }
 
-const connectionCardCss: CSSObject = {
+const connectionCardCss = {
 	...insetCardCss,
 	display: 'grid',
 	gap: spacing.sm,
 	padding: spacing.md,
-}
+} satisfies CSSObject
 
 const connectionNameCss: CSSObject = {
 	fontWeight: typography.fontWeight.semibold,

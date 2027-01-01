@@ -136,7 +136,7 @@ function useNativeSubmitGate() {
 	)
 	return {
 		formRef,
-		pending: snapshot.matches('running'),
+		pending: snapshot.value === 'running',
 		onSubmit(event: FormEvent<HTMLFormElement>) {
 			if (!sendUiEvent(actor, { type: 'SUBMIT' })) event.preventDefault()
 		},

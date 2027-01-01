@@ -676,11 +676,11 @@ const panelArtCss: CSSObject = {
 	},
 }
 
-const panelLedeCss: CSSObject = {
+const panelLedeCss = {
 	margin: 0,
 	color: colors.textMuted,
 	maxWidth: '68ch',
-}
+} satisfies CSSObject
 
 const connectedAgentsLineCss: CSSObject = {
 	...panelLedeCss,

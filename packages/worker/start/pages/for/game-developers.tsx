@@ -1049,12 +1049,12 @@ const languagesCss: CSSObject = {
 	'& p': { fontSize: '.98rem', lineHeight: 1.5 },
 }
 
-const patchColumns: CSSObject = {
+const patchColumns = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1.2fr)',
 	gap: `${spacing.sm} ${spacing['2xl']}`,
 	'@media (max-width: 760px)': { gridTemplateColumns: 'minmax(0, 1fr)' },
-}
+} satisfies CSSObject
 const patchHeadCss: CSSObject = {
 	...patchColumns,
 	paddingBottom: spacing.sm,

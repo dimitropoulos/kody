@@ -115,7 +115,7 @@ const pricingCss: CSSObject = {
 }
 
 // Keep the clouds outside layout. The same image frames both sides of the sky.
-const cloudCss: CSSObject = {
+const cloudCss = {
 	content: '""',
 	position: 'absolute',
 	zIndex: -1,
@@ -123,7 +123,7 @@ const cloudCss: CSSObject = {
 	aspectRatio: '3 / 4',
 	background: `url("${publicAsset('/images/pricing/cloud.webp')}") center / contain no-repeat`,
 	'@media (prefers-color-scheme: dark)': { opacity: 0.18 },
-}
+} satisfies CSSObject
 
 const heroCss: CSSObject = {
 	position: 'relative',

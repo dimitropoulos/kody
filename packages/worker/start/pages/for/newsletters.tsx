@@ -78,13 +78,13 @@ const waveform = [
 	14, 30, 24, 12, 6,
 ]
 
-const hiCss: CSSObject = {
+const hiCss = {
 	background: marker,
 	color: ink,
 	paddingInline: spacing.xs,
 	boxDecorationBreak: 'clone',
 	WebkitBoxDecorationBreak: 'clone',
-}
+} satisfies CSSObject
 const noteCss: CSSObject = {
 	padding: `${spacing.lg} ${spacing.lg} ${spacing.xl}`,
 	background:

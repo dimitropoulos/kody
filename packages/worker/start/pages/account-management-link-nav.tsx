@@ -313,7 +313,7 @@ function ReorderableNavLinks({
 }
 
 /** `.account-nav a` — quiet link pills; only the current one goes green. */
-const accountNavLinkCss: CSSObject = {
+const accountNavLinkCss = {
 	position: 'relative',
 	display: 'flex',
 	alignItems: 'center',
@@ -340,7 +340,7 @@ const accountNavLinkCss: CSSObject = {
 		color: colors.primaryText,
 		backgroundColor: colors.primarySoft,
 	},
-}
+} satisfies CSSObject
 
 const accountMobileNavLinkCss: CSSObject = {
 	...accountNavLinkCss,

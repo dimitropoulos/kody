@@ -441,7 +441,7 @@ const menuCss: CSSObject = {
 	overscrollBehavior: 'contain',
 }
 
-const activeItemCss: CSSObject = {
+const activeItemCss = {
 	'&[data-active], &:focus-visible': {
 		backgroundColor: colors.primarySoftest,
 		outline: 'none',
@@ -449,9 +449,9 @@ const activeItemCss: CSSObject = {
 	[hoverMq]: {
 		'&:hover': { backgroundColor: colors.primarySoftest },
 	},
-}
+} satisfies CSSObject
 
-const baseItemCss: CSSObject = {
+const baseItemCss = {
 	border: 0,
 	borderRadius: '8px',
 	background: 'transparent',
@@ -463,7 +463,7 @@ const baseItemCss: CSSObject = {
 	cursor: 'pointer',
 	transition: `background-color ${transitions.fast}`,
 	...activeItemCss,
-}
+} satisfies CSSObject
 
 const textItemCss: CSSObject = {
 	...baseItemCss,

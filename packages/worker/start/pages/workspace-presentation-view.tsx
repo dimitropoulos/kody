@@ -61,7 +61,7 @@ const PresentationPrintDialog = lazy(() =>
 	),
 )
 
-const controlCss: CSSObject = {
+const controlCss = {
 	...getButtonCss({ variant: 'ghost', size: 'sm' }),
 	height: 32,
 	minHeight: 32,
@@ -75,7 +75,7 @@ const controlCss: CSSObject = {
 		background: colors.primarySoft,
 		color: colors.primaryText,
 	},
-}
+} satisfies CSSObject
 
 const iconControlCss: CSSObject = {
 	...controlCss,

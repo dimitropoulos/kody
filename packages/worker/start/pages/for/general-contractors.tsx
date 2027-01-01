@@ -1074,12 +1074,12 @@ const trackCss: CSSObject = {
 }
 
 const ink = 'oklch(0.24 0.02 250)'
-const formFills: CSSObject = {
+const formFills = {
 	'& .blue': { background: forms.blue, color: ink },
 	'& .green': { background: forms.green, color: ink },
 	'& .canary': { background: forms.canary, color: ink },
 	'& .pink': { background: forms.pink, color: ink },
-}
+} satisfies CSSObject
 const drawCss: CSSObject = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1.1fr) minmax(0, 1fr)',

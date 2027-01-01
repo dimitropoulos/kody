@@ -1012,11 +1012,11 @@ const packageContextCss: CSSObject = {
 	padding: `${spacing.xs} ${spacing.sm}`,
 }
 
-const smallMutedCss: CSSObject = {
+const smallMutedCss = {
 	margin: 0,
 	color: colors.textMuted,
 	fontSize: typography.fontSize.sm,
-}
+} satisfies CSSObject
 
 const noteCss: CSSObject = {
 	...smallMutedCss,

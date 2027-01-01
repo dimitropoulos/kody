@@ -305,6 +305,6 @@ const debitRateBarTrackCss: CSSObject = {
 	},
 }
 
-const debitRateBarFillCss: CSSObject = {
+const debitRateBarFillCss = {
 	height: '100%',
-}
+} satisfies CSSObject

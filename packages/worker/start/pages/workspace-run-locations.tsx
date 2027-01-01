@@ -318,7 +318,10 @@ export function RunLocationsPanel({
 	)
 }
 
-const mutedCss: CSSObject = { fontSize: '0.8rem', color: colors.textMuted }
+const mutedCss = {
+	fontSize: '0.8rem',
+	color: colors.textMuted,
+} satisfies CSSObject
 const bodyCss: CSSObject = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1fr)',

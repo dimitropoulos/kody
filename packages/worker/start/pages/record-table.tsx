@@ -209,12 +209,12 @@ const paneCss: CSSObject = {
 	overflow: 'clip',
 }
 
-const tableScrollerCss: CSSObject = {
+const tableScrollerCss = {
 	width: '100%',
 	minWidth: 0,
 	overflowX: 'auto',
 	WebkitOverflowScrolling: 'touch',
-}
+} satisfies CSSObject
 
 const toolbarCss: CSSObject = {
 	display: 'flex',
@@ -251,7 +251,7 @@ const tableCss: CSSObject = {
 	fontSize: typography.fontSize.sm,
 }
 
-const headCellCss: CSSObject = {
+const headCellCss = {
 	position: 'sticky' as const,
 	top: 0,
 	zIndex: 1,
@@ -265,19 +265,19 @@ const headCellCss: CSSObject = {
 	borderBottom: `1px solid ${colors.borderSubtle}`,
 	whiteSpace: 'nowrap' as const,
 	backgroundColor: colors.surface,
-}
+} satisfies CSSObject
 
-const cellCss: CSSObject = {
+const cellCss = {
 	padding: `${spacing.sm} ${spacing.md}`,
 	borderBottom: `1px solid ${colors.borderSubtle}`,
 	verticalAlign: 'middle' as const,
 	color: colors.text,
 	overflow: 'hidden',
 	textOverflow: 'ellipsis',
-}
+} satisfies CSSObject
 
 /** Stacking is an explicit display choice, independent of container width. */
-const cardFallbackCss: CSSObject = {
+const cardFallbackCss = {
 	'& thead': { display: 'none' },
 	'& table, & tbody, & tr, & td': { display: 'block', width: 'auto' },
 	'& tbody tr': {
@@ -328,7 +328,7 @@ const cardFallbackCss: CSSObject = {
 		borderBottom: 0,
 		backgroundColor: 'transparent',
 	},
-}
+} satisfies CSSObject
 
 const rowCss: CSSObject = {
 	'&[data-selected]': {
@@ -408,12 +408,12 @@ const primaryCellContentCss: CSSObject = {
 	minWidth: 0,
 }
 
-const emptyCss: CSSObject = {
+const emptyCss = {
 	margin: 0,
 	padding: spacing.lg,
 	color: colors.textMuted,
 	fontSize: typography.fontSize.sm,
-}
+} satisfies CSSObject
 
 const emptyStateCss: CSSObject = {
 	...emptyCss,
@@ -429,7 +429,7 @@ const emptyActionsCss: CSSObject = {
 }
 
 /** Shared layout for record pages and editors. */
-export const recordBodyCss: CSSObject = {
+export const recordBodyCss = {
 	gridTemplateColumns: 'minmax(0, 1fr)',
 	overflowWrap: 'anywhere',
 	'& h1': { margin: 0, fontSize: typography.fontSize['2xl'], lineHeight: 1.2 },
@@ -437,7 +437,7 @@ export const recordBodyCss: CSSObject = {
 	gap: spacing.lg,
 	minWidth: 0,
 	maxWidth: '100%',
-}
+} satisfies CSSObject
 
 const footerCss: CSSObject = {
 	display: 'grid',

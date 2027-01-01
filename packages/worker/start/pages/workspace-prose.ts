@@ -37,7 +37,7 @@ export const workspaceProse = {
 	},
 } satisfies Record<string, number | CSSObject>
 
-export const workspaceMarkdownCss: CSSObject = {
+export const workspaceMarkdownCss = {
 	...workspaceProse.body,
 	'& p, & li': { ...workspaceProse.text, ...workspaceProse.block },
 	'& h2, & h3, & h4, & h5, & h6': {
@@ -105,4 +105,4 @@ export const workspaceMarkdownCss: CSSObject = {
 		maxWidth: '48ch',
 	},
 	'& a': { color: colors.primary, textUnderlineOffset: 3 },
-}
+} satisfies CSSObject

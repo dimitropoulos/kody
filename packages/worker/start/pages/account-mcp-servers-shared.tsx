@@ -9,21 +9,21 @@ import type { CSSObject } from '@emotion/react'
 const clampedCellCss = recordCellClamp(26)
 
 /** One titled band of the server detail, ruled off from the band above. */
-export const mcpDetailSectionCss: CSSObject = {
+export const mcpDetailSectionCss = {
 	display: 'grid',
 	gap: spacing.sm,
 	minWidth: 0,
 	paddingTop: spacing.lg,
 	borderTop: `1px solid ${colors.borderSubtle}`,
-}
+} satisfies CSSObject
 
 /** Server URLs, tool names, and client ids: monospace that wraps anywhere. */
-export const mcpCodeCss: CSSObject = {
+export const mcpCodeCss = {
 	fontFamily: 'monospace',
 	fontSize: typography.fontSize.sm,
 	overflowWrap: 'anywhere',
 	color: colors.text,
-}
+} satisfies CSSObject
 
 export function hostFromUrl(url: string | null | undefined) {
 	if (!url) return null

@@ -459,7 +459,7 @@ const authVisualCss: CSSObject = {
 	},
 }
 
-const brandBaseCss: CSSObject = {
+const brandBaseCss = {
 	display: 'inline-flex',
 	alignItems: 'center',
 	gap: spacing.sm,
@@ -468,7 +468,7 @@ const brandBaseCss: CSSObject = {
 	textDecoration: 'none',
 	letterSpacing: '-0.01em',
 	'&:hover': { color: colors.text },
-}
+} satisfies CSSObject
 
 const authBrandCss: CSSObject = {
 	...brandBaseCss,

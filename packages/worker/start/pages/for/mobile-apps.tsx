@@ -446,13 +446,14 @@ const change = keyframes({
 const ink = 'oklch(0.25 0.05 264)'
 const coral = 'oklch(0.68 0.19 32)'
 
-const line = (stroke: string, strokeWidth: number): CSSObject => ({
-	fill: 'none',
-	stroke,
-	strokeWidth,
-	strokeLinecap: 'round',
-	strokeLinejoin: 'round',
-})
+const line = (stroke: string, strokeWidth: number) =>
+	({
+		fill: 'none',
+		stroke,
+		strokeWidth,
+		strokeLinecap: 'round',
+		strokeLinejoin: 'round',
+	}) satisfies CSSObject
 const doorsCss: CSSObject = {
 	background: 'oklch(.185 .021 242)',
 	borderRadius: '1rem',

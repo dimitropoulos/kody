@@ -67,7 +67,7 @@ const groupCss: CSSObject = {
  * The shared disclosure look with its muted tone. The `details` stay raw so
  * their long bodies keep their place in this file.
  */
-const disclosureCss: CSSObject = {
+const disclosureCss = {
 	...sharedDisclosureCss,
 	fontSize: typography.fontSize.sm,
 	'& > summary': {
@@ -75,7 +75,7 @@ const disclosureCss: CSSObject = {
 		color: colors.textMuted,
 		fontSize: typography.fontSize.sm,
 	},
-}
+} satisfies CSSObject
 /** Links inside the panel's muted notes: the app link colour, not the browser's. */
 const inlineLinkCss = { color: colors.primaryText }
 /** Combobox input changes that mean the person edited or cleared the text. */

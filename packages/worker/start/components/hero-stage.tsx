@@ -281,7 +281,7 @@ export function HeroStage(props: HeroStageProps) {
 	)
 }
 
-const stageBaseCss: CSSObject = {
+const stageBaseCss = {
 	position: 'relative' as const,
 	aspectRatio: '1',
 	marginInline: 'auto',
@@ -297,7 +297,7 @@ const stageBaseCss: CSSObject = {
 		from: { translate: '0 0', rotate: '0deg' },
 		to: { translate: '0 var(--amt, -9px)', rotate: '2deg' },
 	},
-}
+} satisfies CSSObject
 
 const landingStageCss: CSSObject = {
 	...stageBaseCss,
@@ -311,13 +311,13 @@ const authStageCss: CSSObject = {
 	width: '100%',
 }
 
-const stagePropBaseCss: CSSObject = {
+const stagePropBaseCss = {
 	position: 'absolute' as const,
 	left: 'var(--x)',
 	top: 'var(--y)',
 	width: 'var(--w)',
 	height: 'auto',
-}
+} satisfies CSSObject
 
 /* Each prop drifts on its own period; negative delays desync the field.
    Entrance fade is staggered outward from Kody. Enhance-only. */

@@ -147,7 +147,7 @@ export function PublishChecksPanel(props: {
 	}
 }
 
-const noticeCss: CSSObject = {
+const noticeCss = {
 	display: 'grid',
 	gap: spacing.xs,
 	margin: 0,
@@ -155,7 +155,7 @@ const noticeCss: CSSObject = {
 	borderRadius: '0.55rem',
 	border: `1px solid ${colors.border}`,
 	color: colors.text,
-}
+} satisfies CSSObject
 
 const failedTitleCss: CSSObject = {
 	margin: 0,

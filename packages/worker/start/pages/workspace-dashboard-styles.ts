@@ -2,11 +2,11 @@ import { surfaceCardCss } from '#universal/styles/surface.ts'
 import type { CSSObject } from '@emotion/react'
 import { colors, spacing } from '#universal/styles/tokens.ts'
 
-export const dashboardPanelCss: CSSObject = {
+export const dashboardPanelCss = {
 	...surfaceCardCss,
 	minWidth: 0,
 	overflow: 'hidden',
-}
+} satisfies CSSObject
 
 export const dashboardHeaderCss: CSSObject = {
 	display: 'flex',
@@ -17,7 +17,7 @@ export const dashboardHeaderCss: CSSObject = {
 	padding: `${spacing.lg} ${spacing.lg} ${spacing.md}`,
 }
 
-export const dashboardHeadingCss: CSSObject = {
+export const dashboardHeadingCss = {
 	margin: 0,
 	display: 'flex',
 	alignItems: 'center',
@@ -25,7 +25,7 @@ export const dashboardHeadingCss: CSSObject = {
 	fontSize: '0.9rem',
 	fontWeight: 650,
 	'& svg': { color: colors.textMuted, flexShrink: 0 },
-}
+} satisfies CSSObject
 
 export const dashboardLinkCss: CSSObject = {
 	fontSize: '0.8rem',
@@ -39,7 +39,7 @@ export const dashboardLinkCss: CSSObject = {
 	},
 }
 
-export const dashboardIconCss: CSSObject = {
+export const dashboardIconCss = {
 	display: 'grid',
 	placeItems: 'center',
 	width: '2.5rem',
@@ -49,4 +49,4 @@ export const dashboardIconCss: CSSObject = {
 	color: colors.primaryText,
 	background: `linear-gradient(135deg, ${colors.primarySoft}, ${colors.primarySoftest})`,
 	boxShadow: `inset 0 1px 0 color-mix(in srgb, ${colors.primary} 10%, transparent)`,
-}
+} satisfies CSSObject

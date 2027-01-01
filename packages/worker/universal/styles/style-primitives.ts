@@ -378,17 +378,15 @@ const outlineToneColors = {
  * the card helpers). Kody does not mark a surface with a thick colored stripe
  * on one side; `kody-custom/no-rounded-accent-edge` rejects hand-rolled ones.
  */
-export function getToneOutlineCss(tone: OutlineTone): CSSObject {
-	return { border: `1px solid ${outlineToneColors[tone]}` }
+export function getToneOutlineCss(tone: OutlineTone) {
+	return { border: `1px solid ${outlineToneColors[tone]}` } satisfies CSSObject
 }
 
 /**
  * Callout: a quiet labeled aside on a tinted surface, outlined in its accent
  * color.
  */
-export function getAccentCalloutCss(options?: {
-	accentColor?: string
-}): CSSObject {
+export function getAccentCalloutCss(options?: { accentColor?: string }) {
 	const accent =
 		options?.accentColor ?? `oklch(from ${colors.primary} l c h / 0.3)`
 	return {
@@ -401,7 +399,7 @@ export function getAccentCalloutCss(options?: {
 		'&::selection, & *::selection': {
 			backgroundColor: `oklch(from ${colors.primary} l c h / 0.32)`,
 		},
-	}
+	} satisfies CSSObject
 }
 
 /**
@@ -661,9 +659,7 @@ type SurfaceCardCssOptions = {
 	outlineTone?: OutlineTone
 }
 
-export function getSurfaceCardCss(
-	options: SurfaceCardCssOptions = {},
-): CSSObject {
+export function getSurfaceCardCss(options: SurfaceCardCssOptions = {}) {
 	return {
 		...surfaceCardCss,
 		...(options.interactive
@@ -682,7 +678,7 @@ export function getSurfaceCardCss(
 				}
 			: {}),
 		...(options.outlineTone ? getToneOutlineCss(options.outlineTone) : {}),
-	}
+	} satisfies CSSObject
 }
 
 export const stackedPageCss = {
@@ -810,12 +806,12 @@ export const pageDescriptionCss = {
 	color: colors.textMuted,
 }
 
-export const cardCss: CSSObject = {
+export const cardCss = {
 	...surfaceCardCss,
 	padding: spacing.lg,
 	display: 'grid',
 	gap: spacing.md,
-}
+} satisfies CSSObject
 
 export const insetCardCss = {
 	padding: spacing.md,

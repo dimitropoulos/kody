@@ -214,9 +214,10 @@ export function createConnectOauthDeviceStep(host: ConnectOauthDeviceHost) {
 			}
 			sendUiEvent(flow, {
 				...({
-					type: flow.getSnapshot().matches('polling')
-						? 'POLL_PENDING'
-						: 'SESSION_OK',
+					type:
+						flow.getSnapshot().value === 'polling'
+							? 'POLL_PENDING'
+							: 'SESSION_OK',
 					data: uiContext({
 						status: 'polling',
 						session: {
@@ -307,9 +308,10 @@ export function createConnectOauthDeviceStep(host: ConnectOauthDeviceHost) {
 			}
 			sendUiEvent(flow, {
 				...({
-					type: flow.getSnapshot().matches('polling')
-						? 'POLL_PENDING'
-						: 'SESSION_OK',
+					type:
+						flow.getSnapshot().value === 'polling'
+							? 'POLL_PENDING'
+							: 'SESSION_OK',
 					data: uiContext({ status: 'polling', session: started }).data,
 				} as Parameters<typeof flow.send>[0]),
 				requestId: generation,

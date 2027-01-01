@@ -248,12 +248,12 @@ const pageCss: CSSObject = {
 	marginInline: 'auto',
 }
 
-const bodyCss: CSSObject = {
+const bodyCss = {
 	margin: 0,
 	color: colors.text,
 	fontSize: typography.fontSize.base,
 	lineHeight: 1.5,
-}
+} satisfies CSSObject
 
 const mutedCss: CSSObject = {
 	margin: 0,

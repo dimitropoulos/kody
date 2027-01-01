@@ -350,7 +350,7 @@ const labelRowCss: CSSObject = {
 	},
 }
 
-const tipPanelCss: CSSObject = {
+const tipPanelCss = {
 	positionArea: 'bottom span-right',
 	positionTryFallbacks: 'flip-block, flip-inline',
 	inset: 'auto',
@@ -367,7 +367,7 @@ const tipPanelCss: CSSObject = {
 	'&:popover-open': {
 		display: 'grid',
 	},
-}
+} satisfies CSSObject
 
 const tipBodyCss: CSSObject = {
 	margin: 0,

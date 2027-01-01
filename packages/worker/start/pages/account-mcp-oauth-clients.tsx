@@ -421,11 +421,11 @@ export function AccountMcpOauthClientsPage({
 	)
 }
 
-const inlineCodeCss: CSSObject = {
+const inlineCodeCss = {
 	fontFamily: typography.fontFamilyMono,
 	fontSize: typography.fontSize.sm,
 	color: colors.text,
-}
+} satisfies CSSObject
 
 const mutationResources = [
 	'loadMcpOauthClientsPage',

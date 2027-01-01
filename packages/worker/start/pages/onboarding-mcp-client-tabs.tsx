@@ -464,7 +464,7 @@ const pickerGridCss: CSSObject = {
 	},
 }
 
-const pickerCardCss: CSSObject = {
+const pickerCardCss = {
 	display: 'grid',
 	justifyItems: 'center',
 	alignContent: 'center',
@@ -495,7 +495,7 @@ const pickerCardCss: CSSObject = {
 		'&:hover': { transform: 'none' },
 		'&:active': { transform: 'none' },
 	},
-}
+} satisfies CSSObject
 
 const pickerCardConnectedMarkCss: CSSObject = {
 	...pickerCardCss,

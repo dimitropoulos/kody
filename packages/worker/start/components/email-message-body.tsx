@@ -10,11 +10,11 @@ import { colors, radius, spacing } from '#universal/styles/tokens.ts'
 import { PageSection } from './page-section.tsx'
 import { Tab, TabList, TabPanel, Tabs } from './tabs.tsx'
 
-const emailBodyPreCss: CSSObject = {
+const emailBodyPreCss = {
 	margin: 0,
 	whiteSpace: 'pre-wrap',
 	overflowX: 'auto',
-}
+} satisfies CSSObject
 
 const emailBodyEmptyCss: CSSObject = {
 	margin: 0,

@@ -30,8 +30,8 @@ export function appMainCss(
 	}
 }
 
-export const mainGutterPaddingCss: CSSObject = {
+export const mainGutterPaddingCss = {
 	padding: `${spacing.lg} ${spacing.xl} ${spacing.sm}`,
 	[mq.tablet]: { padding: `${spacing.sm} ${spacing.sm} 0` },
 	[mq.mobile]: { padding: `${spacing.md} ${spacing.md} ${spacing.sm}` },
-}
+} satisfies CSSObject

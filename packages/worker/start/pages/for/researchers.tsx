@@ -79,13 +79,14 @@ const sem = (values: ReadonlyArray<number>) => {
 }
 
 /** SVG type grows as the drawing shrinks, so it stays readable on a phone. */
-const svgTextCss = (size: number, small: number, phone: number): CSSObject => ({
-	fontSize: size,
-	'&.mid': { textAnchor: 'middle' },
-	'&.end': { textAnchor: 'end' },
-	'@media (max-width: 1100px)': { fontSize: small },
-	'@media (max-width: 600px)': { fontSize: phone },
-})
+const svgTextCss = (size: number, small: number, phone: number) =>
+	({
+		fontSize: size,
+		'&.mid': { textAnchor: 'middle' },
+		'&.end': { textAnchor: 'end' },
+		'@media (max-width: 1100px)': { fontSize: small },
+		'@media (max-width: 600px)': { fontSize: phone },
+	}) satisfies CSSObject
 
 function Axes() {
 	return (

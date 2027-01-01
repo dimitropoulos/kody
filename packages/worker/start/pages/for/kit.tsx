@@ -314,25 +314,25 @@ const pageCss: CSSObject = {
 }
 
 /** Site-width container, for page sections that build their own band. */
-export const wrapCss: CSSObject = {
+export const wrapCss = {
 	maxWidth: layoutMaxWidths.extended,
 	marginInline: 'auto',
 	paddingInline: pageGutter,
 	boxSizing: 'border-box',
 	width: '100%',
-}
+} satisfies CSSObject
 
 const rise = keyframes({
 	from: { transform: 'translateY(12px)', opacity: 0.65 },
 })
 // Keep the image in its own layer. The text stays on a dark exposure
 // even when a bright subject moves behind the edge of the scrim.
-const litCopyCss: CSSObject = {
+const litCopyCss = {
 	color: '#fff',
 	'& p': { color: '#f5f6f8', textShadow: '0 1px 5px #0008' },
 	'--action-bg': '#fff',
 	'--action-fg': '#10151c',
-}
+} satisfies CSSObject
 const tableauCss: CSSObject = {
 	position: 'relative',
 	isolation: 'isolate',

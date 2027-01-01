@@ -44,10 +44,7 @@ function intrinsicUserAvatarSize(size: UserAvatarSize) {
 	return typeof size === 'number' ? size : size.wide
 }
 
-function avatarFaceSizeCss(input: {
-	size: UserAvatarSize
-	well: boolean
-}): CSSObject {
+function avatarFaceSizeCss(input: { size: UserAvatarSize; well: boolean }) {
 	const fontFactor = input.well ? 0.36 : 0.4
 	const minFont = input.well ? 11 : 12
 	const fontPx = (px: number) =>
@@ -58,7 +55,7 @@ function avatarFaceSizeCss(input: {
 			width: `${input.size}px`,
 			height: `${input.size}px`,
 			fontSize: fontPx(input.size),
-		}
+		} satisfies CSSObject
 	}
 
 	const minWidth = input.size.wideMinWidth ?? 821
@@ -71,7 +68,7 @@ function avatarFaceSizeCss(input: {
 			height: `${input.size.wide}px`,
 			fontSize: fontPx(input.size.wide),
 		},
-	}
+	} satisfies CSSObject
 }
 
 let graphemes: Intl.Segmenter | null | undefined

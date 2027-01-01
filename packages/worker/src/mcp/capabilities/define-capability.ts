@@ -380,7 +380,7 @@ function mergeKeywords(
 
 function createSchemaParser(schema: CapabilitySchemaDefinition) {
 	if (isZodSchema(schema)) {
-		return (value: unknown) => schema.parse(value)
+		return (value: unknown) => z.parse(schema, value)
 	}
 
 	return (value: unknown) => value
@@ -452,6 +452,8 @@ function normalizeJsonSchemaDefaultsOptional(schema: unknown): unknown {
 	return normalizedSchema
 }
 
-function isZodSchema(schema: CapabilitySchemaDefinition): schema is z.ZodType {
-	return schema instanceof z.ZodType
+function isZodSchema(
+	schema: CapabilitySchemaDefinition,
+): schema is z.core.$ZodType {
+	return schema instanceof z.core.$ZodType
 }

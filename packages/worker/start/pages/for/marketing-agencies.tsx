@@ -868,13 +868,13 @@ const slideTopCss: CSSObject = {
 	gap: spacing.md,
 	'& b': { fontFamily: 'var(--font-display)', fontSize: '1.15rem' },
 }
-const slideTitleCss: CSSObject = {
+const slideTitleCss = {
 	fontSize: 'clamp(1.6rem, 3vw, 2.35rem)',
 	fontWeight: 700,
 	lineHeight: 1.1,
 	letterSpacing: '-0.02em',
 	maxWidth: '32rem',
-}
+} satisfies CSSObject
 const slideTextCss: CSSObject = {
 	...slideTitleCss,
 	marginTop: 'auto',
@@ -994,7 +994,7 @@ const adOfferCss: CSSObject = {
 	lineHeight: 1.1,
 	'& span': { display: 'block', fontSize: '1rem', fontWeight: 550 },
 }
-const markCss: CSSObject = {
+const markCss = {
 	display: 'grid',
 	placeItems: 'center',
 	flex: '0 0 2rem',
@@ -1004,7 +1004,7 @@ const markCss: CSSObject = {
 	color: 'oklch(0.99 0.005 8)',
 	fontSize: '1rem',
 	lineHeight: 1,
-}
+} satisfies CSSObject
 const pinCss: CSSObject = {
 	...markCss,
 	position: 'absolute',
