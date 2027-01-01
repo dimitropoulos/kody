@@ -124,9 +124,10 @@ export function VerifyRoute({
 		const protection = readPublicFormProtection(formData, form)
 		if (!code) {
 			transition({
-				type: flowActor.getSnapshot().matches('submitting')
-					? 'RESPONSE_ERROR'
-					: 'VALIDATION_ERROR',
+				type:
+					flowActor.getSnapshot().value === 'submitting'
+						? 'RESPONSE_ERROR'
+						: 'VALIDATION_ERROR',
 				data: uiContext({
 					status: 'error',
 					message: 'Enter the 6-digit code from your authenticator app.',
@@ -156,9 +157,10 @@ export function VerifyRoute({
 					return
 				}
 				transition({
-					type: flowActor.getSnapshot().matches('submitting')
-						? 'RESPONSE_ERROR'
-						: 'VALIDATION_ERROR',
+					type:
+						flowActor.getSnapshot().value === 'submitting'
+							? 'RESPONSE_ERROR'
+							: 'VALIDATION_ERROR',
 					data: uiContext({
 						status: 'error',
 						message:
@@ -178,9 +180,10 @@ export function VerifyRoute({
 		} catch {
 			if (addExpectedActor) setRequiresRestart(true)
 			transition({
-				type: flowActor.getSnapshot().matches('submitting')
-					? 'RESPONSE_ERROR'
-					: 'VALIDATION_ERROR',
+				type:
+					flowActor.getSnapshot().value === 'submitting'
+						? 'RESPONSE_ERROR'
+						: 'VALIDATION_ERROR',
 				data: uiContext({
 					status: 'error',
 					message: 'Network error. Please try again.',

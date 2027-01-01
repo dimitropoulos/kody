@@ -58,11 +58,11 @@ import {
 	spacing,
 	typography,
 } from '#universal/styles/tokens.ts'
-const smallMutedCss: CSSObject = {
+const smallMutedCss = {
 	margin: 0,
 	color: colors.textMuted,
 	fontSize: typography.fontSize.sm,
-}
+} satisfies CSSObject
 const listCss: CSSObject = { margin: 0, padding: 0, listStyle: 'none' }
 /** Text on the left, actions on the right; actions drop under the text on phones. */
 const rowCss: CSSObject = {

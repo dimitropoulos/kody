@@ -458,14 +458,14 @@ const flapCss: CSSObject = {
 			'linear-gradient(to bottom, oklch(0.25 0.05 268 / .16), transparent 1.4rem)',
 	},
 }
-const revealSheet: CSSObject = {
+const revealSheet = {
 	'@supports (animation-timeline: view())': {
 		animationTimeline: 'view()',
 		animationDuration: 'auto',
 		animationRange: 'entry 0% cover 32%',
 		animationDelay: '0s !important',
 	},
-}
+} satisfies CSSObject
 const crease = 'oklch(0.25 0.05 268 / .2), transparent 2.6rem'
 const leftFlapCss: CSSObject = {
 	'--folded': 'rotateY(82deg)',

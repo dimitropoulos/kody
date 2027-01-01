@@ -32,14 +32,14 @@ type StackProps = Omit<ComponentProps<'div'>, 'ref'> & {
 	ref?: ComponentProps<'div'>['ref']
 }
 
-export function stackCss(gap: SpaceToken = 'md', align?: Align): CSSObject {
+export function stackCss(gap: SpaceToken = 'md', align?: Align) {
 	return {
 		display: 'grid',
 		gridTemplateColumns: 'minmax(0, 1fr)',
 		alignContent: 'start',
 		gap: spacing[gap],
 		...(align ? { justifyItems: alignValues[align] } : {}),
-	}
+	} satisfies CSSObject
 }
 
 /**
@@ -74,7 +74,7 @@ export function inlineCss(
 	align: Align = 'center',
 	justify: Justify = 'start',
 	wrap = true,
-): CSSObject {
+) {
 	return {
 		display: 'flex',
 		flexWrap: wrap ? 'wrap' : 'nowrap',
@@ -82,7 +82,7 @@ export function inlineCss(
 		justifyContent: justifyValues[justify],
 		gap: spacing[gap],
 		minWidth: 0,
-	}
+	} satisfies CSSObject
 }
 
 /** Horizontal row for button groups, toolbars and meta rows. */

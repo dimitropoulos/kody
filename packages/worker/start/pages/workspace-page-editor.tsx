@@ -2034,7 +2034,7 @@ function WorkspaceLinkBlock({
 					)}
 				</div>
 			)}
-			<NodeViewContent
+			<NodeViewContent<'div'>
 				className="block-text block-link-url"
 				aria-label="Link URL"
 				data-placeholder={labels.link}
@@ -2210,7 +2210,7 @@ function WorkspaceBlockView({
 				<WorkspaceLinkBlock {...{ node, editor, getPos, updateAttributes }} />
 			) : kind === 'mermaid' ? (
 				<>
-					<NodeViewContent
+					<NodeViewContent<'div'>
 						className="block-text"
 						aria-label="Mermaid source"
 						data-placeholder={labels.mermaid}
@@ -2276,7 +2276,7 @@ function WorkspaceBlockView({
 							node.attrs.title || 'Section'
 						)}
 					</summary>
-					<NodeViewContent
+					<NodeViewContent<'div'>
 						className="block-text"
 						data-placeholder={labels.collapse}
 					/>
@@ -2313,7 +2313,7 @@ function WorkspaceBlockView({
 					{kind === 'heading' && (
 						<SectionToggle id={node.attrs.id} text={node.textContent} />
 					)}
-					<NodeViewContent
+					<NodeViewContent<'div'>
 						className="block-text"
 						data-placeholder={
 							kind === 'paragraph'

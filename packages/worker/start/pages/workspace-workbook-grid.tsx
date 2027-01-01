@@ -401,7 +401,7 @@ const arrowOffsets = {
 	ArrowRight: [0, 1],
 } as const
 
-const sheetButtonCss: CSSObject = {
+const sheetButtonCss = {
 	...getButtonCss({ variant: 'ghost', size: 'sm' }),
 	display: 'inline-grid',
 	placeItems: 'center',
@@ -411,7 +411,7 @@ const sheetButtonCss: CSSObject = {
 	padding: 0,
 	flexShrink: 0,
 	boxShadow: 'none',
-}
+} satisfies CSSObject
 
 function sheetName(name: string) {
 	return name.trim().slice(0, 100) || 'Imported sheet'
@@ -11828,7 +11828,7 @@ function WorkbookGrid(props: {
 														columnIndex,
 														key,
 													)
-													const cellTextCss: CSSObject = {
+													const cellTextCss = {
 														textAlign: cell?.alignment,
 														fontFamily: cell?.fontFamily
 															? workbookFontFamilyCss(cell.fontFamily)
@@ -11859,7 +11859,7 @@ function WorkbookGrid(props: {
 														paddingInlineEnd: accessoryCount
 															? 4 + accessoryCount * 22
 															: undefined,
-													}
+													} satisfies CSSObject
 													const baseFill =
 														cell?.fillColor ?? bandFill(rowIndex, columnIndex)
 													const fill = conditional?.fill ?? baseFill

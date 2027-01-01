@@ -197,14 +197,14 @@ export function ProfileTree<Profile extends ProfileHierarchyItem>(props: {
 	)
 }
 
-const treeCss: CSSObject = {
+const treeCss = {
 	listStyle: 'none',
 	margin: 0,
 	padding: 0,
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1fr)',
 	gap: spacing.xs,
-}
+} satisfies CSSObject
 
 const groupCss: CSSObject = {
 	...treeCss,

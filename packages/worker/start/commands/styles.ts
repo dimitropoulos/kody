@@ -39,7 +39,7 @@ export const rowCss: CSSObject = {
 		color: colors.primaryText,
 	},
 }
-export const footerCss: CSSObject = {
+export const footerCss = {
 	display: 'flex',
 	gap: spacing.sm,
 	alignItems: 'center',
@@ -48,7 +48,7 @@ export const footerCss: CSSObject = {
 	fontSize: 12,
 	color: colors.textMuted,
 	flexWrap: 'wrap',
-}
+} satisfies CSSObject
 export const compactSelectCss: CSSObject = {
 	...getControlCornerCss('xs'),
 	border: `1px solid ${colors.border}`,

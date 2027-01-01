@@ -360,20 +360,20 @@ const nameCss: CSSObject = {
 	whiteSpace: 'nowrap',
 }
 const iconCss = dashboardIconCss
-const statusCss: CSSObject = {
+const statusCss = {
 	padding: `${spacing.xs} ${spacing.sm}`,
 	borderRadius: '0.5rem',
 	fontSize: '0.8rem',
 	fontWeight: 550,
 	flexShrink: 0,
-}
-const emptyCss: CSSObject = {
+} satisfies CSSObject
+const emptyCss = {
 	margin: 0,
 	padding: spacing.md,
 	fontSize: '0.875rem',
 	color: colors.textMuted,
 	'& p': { margin: `0 0 ${spacing.sm}` },
-}
+} satisfies CSSObject
 
 /*
  * A loaded panel keeps the block size reserved for its rows (the overview is

@@ -570,7 +570,7 @@ const sheetCss: CSSObject = {
 		letterSpacing: '-.02em',
 	},
 }
-const rowsCss: CSSObject = {
+const rowsCss = {
 	'& dl > div': {
 		display: 'grid',
 		gridTemplateColumns: 'minmax(0, 1fr) fit-content(52%)',
@@ -584,7 +584,7 @@ const rowsCss: CSSObject = {
 		fontWeight: 600,
 		fontVariantNumeric: 'tabular-nums',
 	},
-}
+} satisfies CSSObject
 const reportCss: CSSObject = {
 	...rowsCss,
 	display: 'grid',

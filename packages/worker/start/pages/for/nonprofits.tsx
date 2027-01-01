@@ -530,14 +530,14 @@ const threadedCss: CSSObject = {
 	position: 'relative',
 	'& > section > div': { position: 'relative', zIndex: 1 },
 }
-const lineCss: CSSObject = {
+const lineCss = {
 	fill: 'none',
 	stroke: 'var(--for-accent)',
 	strokeWidth: 3.5,
 	strokeLinecap: 'round',
 	strokeLinejoin: 'round',
 	vectorEffect: 'non-scaling-stroke',
-}
+} satisfies CSSObject
 const runCss: CSSObject = {
 	position: 'absolute',
 	inset: 0,
@@ -628,12 +628,12 @@ const signatureCss: CSSObject = {
 	'& path': { ...lineCss, strokeWidth: 2.5 },
 }
 
-const splitCss: CSSObject = {
+const splitCss = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1.35fr) minmax(0, 1fr)',
 	gap: `${spacing.xl} clamp(${spacing.xl}, 6vw, calc(${spacing['2xl']} * 2))`,
 	'@media (max-width: 860px)': { gridTemplateColumns: 'minmax(0, 1fr)' },
-}
+} satisfies CSSObject
 const volunteersCss: CSSObject = { ...splitCss, alignItems: 'center' }
 const rosterCss: CSSObject = {
 	display: 'grid',

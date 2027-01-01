@@ -117,13 +117,13 @@ const accountSectionLedeCss: CSSObject = {
 /** `.verified` — the little green status pill next to the account email. */
 
 /** `.account-actions` — wrapping row of small pill/ghost actions. */
-export const accountActionsCss: CSSObject = {
+export const accountActionsCss = {
 	display: 'flex',
 	flexWrap: 'wrap' as const,
 	// A text link beside a button sits on the button's center line, not its top.
 	alignItems: 'center',
 	gap: spacing.sm,
-}
+} satisfies CSSObject
 
 /** `.account-more` — quiet green disclosure ("Change email"). */
 /** Kept for existing `details`; new code renders `Disclosure`. */
@@ -889,9 +889,9 @@ export function TimestampValue(props: {
  * The redesign never uses green as a background wash — emphasis lives in the
  * callout's copy and action, not its border.
  */
-export const noticeCardCss: CSSObject = {
+export const noticeCardCss = {
 	display: 'grid',
 	gap: spacing.md,
 	padding: spacing.lg,
 	...surfaceCardCss,
-}
+} satisfies CSSObject

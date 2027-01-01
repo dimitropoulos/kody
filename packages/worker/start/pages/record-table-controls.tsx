@@ -151,7 +151,7 @@ export function recordCellClamp(ch: number) {
 }
 
 /** Date/duration cell: one token, aligned figures, quieter than the name. */
-export const recordStampCss: CSSObject = {
+export const recordStampCss = {
 	display: 'block',
 	minWidth: 0,
 	maxWidth: '100%',
@@ -161,7 +161,7 @@ export const recordStampCss: CSSObject = {
 	fontVariantNumeric: 'tabular-nums',
 	color: colors.textMuted,
 	fontSize: '0.84rem',
-}
+} satisfies CSSObject
 
 export const visuallyHiddenCss: CSSObject = {
 	position: 'absolute' as const,
@@ -201,7 +201,7 @@ export function RecordDot(props: { active: boolean; title: string }) {
 	)
 }
 
-const chipCss: CSSObject = {
+const chipCss = {
 	display: 'inline-block',
 	padding: `0 ${spacing.sm}`,
 	borderRadius: radius.md,
@@ -215,7 +215,7 @@ const chipCss: CSSObject = {
 	maxWidth: '100%',
 	overflow: 'hidden',
 	textOverflow: 'ellipsis',
-}
+} satisfies CSSObject
 
 const activeChipCss: CSSObject = {
 	...chipCss,

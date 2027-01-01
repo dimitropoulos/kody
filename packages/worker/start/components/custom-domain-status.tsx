@@ -220,12 +220,12 @@ const hostnameCss: CSSObject = {
 	overflowWrap: 'anywhere',
 }
 
-const reasonCss: CSSObject = {
+const reasonCss = {
 	margin: 0,
 	fontSize: typography.fontSize.sm,
 	color: colors.textMuted,
 	lineHeight: 1.5,
-}
+} satisfies CSSObject
 
 const attentionReasonCss: CSSObject = {
 	...reasonCss,

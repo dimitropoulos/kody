@@ -44,34 +44,34 @@ export function useMenuDialog(open: boolean) {
 	return { trigger, fromMenu, finalFocus: viaMenu ? trigger : undefined }
 }
 
-export const muted: CSSObject = {
+export const muted = {
 	margin: 0,
 	color: colors.textMuted,
 	fontSize: typography.fontSize.sm,
 	lineHeight: 1.5,
-}
-export const clipped: CSSObject = {
+} satisfies CSSObject
+export const clipped = {
 	display: 'block',
 	minWidth: 0,
 	overflow: 'hidden',
 	textOverflow: 'ellipsis',
 	whiteSpace: 'nowrap',
-}
-export const heading: CSSObject = {
+} satisfies CSSObject
+export const heading = {
 	margin: 0,
 	fontFamily: typography.fontFamilyDisplay,
 	fontWeight: 700,
 	fontSize: typography.fontSize.base,
 	letterSpacing: '-0.015em',
 	lineHeight: 1.25,
-}
-export const chatHeader: CSSObject = {
+} satisfies CSSObject
+export const chatHeader = {
 	boxSizing: 'border-box',
 	minHeight: 56,
 	flexShrink: 0,
 	padding: `${spacing.sm} ${spacing.md}`,
 	borderBottom: `1px solid ${colors.borderSubtle}`,
-}
+} satisfies CSSObject
 // The sidebars have rem minimum widths. Fold them away before enlarged
 // text leaves too little room for the conversation and its composer.
 export const narrowChat = '@container chat (max-width: max(700px, 43.75rem))'
@@ -81,12 +81,12 @@ export const compactChat = '@container chat (max-width: max(1000px, 62.5rem))'
 
 export const tightComposer = '@container composer (max-width: 19rem)'
 // Keep touch targets usable in a narrow room with enlarged text.
-export const tightToolbar: CSSObject = {
+export const tightToolbar = {
 	[tightComposer]: {
 		gap: 0,
 		'& button': { minWidth: 44, minHeight: 44 },
 	},
-}
+} satisfies CSSObject
 
 // Chat-specific toolbar glyphs use the same stroke weight as the shared icons.
 const glyphs = {

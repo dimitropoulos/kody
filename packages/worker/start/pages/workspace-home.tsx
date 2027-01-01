@@ -90,12 +90,12 @@ const agentScroll = keyframes(
 
 const motionOk = '@media (prefers-reduced-motion: no-preference)'
 const compactCallout = '@media(max-width:760px)'
-const agentPlate: CSSObject = {
+const agentPlate = {
 	background: colors.surface,
 	border: `1px solid ${colors.border}`,
 	borderRadius: radius.xl,
 	boxShadow: shadows.sm,
-}
+} satisfies CSSObject
 
 function CalloutAgentMark({ agent }: { agent: WithAgent }) {
 	return (

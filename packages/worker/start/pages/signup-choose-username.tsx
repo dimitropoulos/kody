@@ -108,9 +108,10 @@ export function SignupChooseUsernamePage(props: {
 		const nextUsername = username.trim().toLowerCase()
 		if (!nextUsername) {
 			transition({
-				type: flowActor.getSnapshot().matches('submitting')
-					? 'RESPONSE_ERROR'
-					: 'VALIDATION_ERROR',
+				type:
+					flowActor.getSnapshot().value === 'submitting'
+						? 'RESPONSE_ERROR'
+						: 'VALIDATION_ERROR',
 				data: uiContext({ status: 'error', message: 'Username is required.' })
 					.data,
 			} as Parameters<typeof flowActor.send>[0])
@@ -122,9 +123,10 @@ export function SignupChooseUsernamePage(props: {
 			availability.status === 'invalid'
 		) {
 			transition({
-				type: flowActor.getSnapshot().matches('submitting')
-					? 'RESPONSE_ERROR'
-					: 'VALIDATION_ERROR',
+				type:
+					flowActor.getSnapshot().value === 'submitting'
+						? 'RESPONSE_ERROR'
+						: 'VALIDATION_ERROR',
 				data: uiContext({
 					status: 'error',
 					message: availability.reason ?? 'That username cannot be used.',
@@ -145,9 +147,10 @@ export function SignupChooseUsernamePage(props: {
 		}
 		if (availability.status === 'checking') {
 			transition({
-				type: flowActor.getSnapshot().matches('submitting')
-					? 'RESPONSE_ERROR'
-					: 'VALIDATION_ERROR',
+				type:
+					flowActor.getSnapshot().value === 'submitting'
+						? 'RESPONSE_ERROR'
+						: 'VALIDATION_ERROR',
 				data: uiContext({
 					status: 'error',
 					message: 'Wait for the availability check to finish.',
@@ -174,9 +177,10 @@ export function SignupChooseUsernamePage(props: {
 			if (!payload) return
 			if (!payload.successful || payload.ok !== true) {
 				transition({
-					type: flowActor.getSnapshot().matches('submitting')
-						? 'RESPONSE_ERROR'
-						: 'VALIDATION_ERROR',
+					type:
+						flowActor.getSnapshot().value === 'submitting'
+							? 'RESPONSE_ERROR'
+							: 'VALIDATION_ERROR',
 					data: uiContext({
 						status: 'error',
 						message:
@@ -202,9 +206,10 @@ export function SignupChooseUsernamePage(props: {
 			)
 		} catch {
 			transition({
-				type: flowActor.getSnapshot().matches('submitting')
-					? 'RESPONSE_ERROR'
-					: 'VALIDATION_ERROR',
+				type:
+					flowActor.getSnapshot().value === 'submitting'
+						? 'RESPONSE_ERROR'
+						: 'VALIDATION_ERROR',
 				data: uiContext({
 					status: 'error',
 					message: 'Network error. Please try again.',

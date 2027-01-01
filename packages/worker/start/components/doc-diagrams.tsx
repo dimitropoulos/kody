@@ -223,7 +223,7 @@ const stageCss: CSSObject = {
 	},
 }
 
-const cardCss: CSSObject = {
+const cardCss = {
 	margin: 0,
 	padding: spacing.sm,
 	border: `1px solid ${colors.border}`,
@@ -233,12 +233,12 @@ const cardCss: CSSObject = {
 	alignContent: 'start',
 	gap: spacing.xs,
 	minWidth: 0,
-}
+} satisfies CSSObject
 
-const gatewayCardCss: CSSObject = {
+const gatewayCardCss = {
 	borderColor: colors.primary,
 	background: colors.primarySoftest,
-}
+} satisfies CSSObject
 
 const cardTitleCss: CSSObject = {
 	margin: 0,
@@ -286,11 +286,11 @@ const checkListCss: CSSObject = {
 	},
 }
 
-const replyCss: CSSObject = {
+const replyCss = {
 	margin: 0,
 	fontSize: typography.fontSize.xs,
 	color: colors.textMuted,
-}
+} satisfies CSSObject
 
 const noteCss: CSSObject = {
 	margin: 0,
@@ -319,7 +319,7 @@ const wireLineCss: CSSObject = {
 	},
 }
 
-const wireDotCss: CSSObject = {
+const wireDotCss = {
 	position: 'absolute' as const,
 	left: '0%',
 	top: '50%',
@@ -330,7 +330,7 @@ const wireDotCss: CSSObject = {
 	borderRadius: radius.full,
 	background: colors.primary,
 	opacity: 0,
-}
+} satisfies CSSObject
 
 const wireLabelCss: CSSObject = {
 	position: 'absolute' as const,

@@ -254,21 +254,24 @@ const gridCss: CSSObject = {
 	gap: spacing.lg,
 	'@media (max-width: 1100px)': { gridTemplateColumns: 'minmax(0, 1fr)' },
 }
-const placeholderBarCss: CSSObject = {
+const placeholderBarCss = {
 	height: '0.75rem',
 	borderRadius: '999px',
 	background: colors.borderSubtle,
-}
+} satisfies CSSObject
 const panelCss = dashboardPanelCss
 const headerCss = dashboardHeaderCss
 const headingCss = dashboardHeadingCss
-const mutedCss: CSSObject = { fontSize: '0.8rem', color: colors.textMuted }
-const bodyCss: CSSObject = {
+const mutedCss = {
+	fontSize: '0.8rem',
+	color: colors.textMuted,
+} satisfies CSSObject
+const bodyCss = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1fr)',
 	gap: spacing.md,
 	padding: `${spacing.md} ${spacing.lg} ${spacing.lg}`,
-}
+} satisfies CSSObject
 const billingGridCss: CSSObject = {
 	...bodyCss,
 	display: 'grid',
@@ -282,13 +285,13 @@ const legendCss: CSSObject = {
 	flexWrap: 'wrap',
 	fontSize: '0.8rem',
 }
-const spendColumnCss: CSSObject = {
+const spendColumnCss = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(0, 1fr)',
 	alignContent: 'start',
 	gap: spacing.sm,
 	minWidth: 0,
-}
+} satisfies CSSObject
 const noteCss: CSSObject = {
 	...mutedCss,
 	margin: 0,
@@ -316,7 +319,11 @@ const trackCss: CSSObject = {
 	background: colors.border,
 	marginTop: spacing.sm,
 }
-const fillCss: CSSObject = { display: 'block', height: '100%', borderRadius: 4 }
+const fillCss = {
+	display: 'block',
+	height: '100%',
+	borderRadius: 4,
+} satisfies CSSObject
 const emptyCss: CSSObject = {
 	margin: `${spacing.sm} 0`,
 	fontSize: '0.875rem',

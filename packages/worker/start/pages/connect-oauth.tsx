@@ -382,7 +382,7 @@ export function ConnectOauthRoute({
 			const next = update(previous)
 			const submitting = next.currentStep !== 'success' && next.submitting
 			const event =
-				operationActor.getSnapshot().matches('submitting') === submitting
+				(operationActor.getSnapshot().value === 'submitting') === submitting
 					? null
 					: {
 							type: submitting ? ('SUBMIT' as const) : ('SETTLED' as const),

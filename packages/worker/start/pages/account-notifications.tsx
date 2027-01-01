@@ -59,20 +59,20 @@ type Device = AccountNotificationsData['devices'][number]
 type CategoryState = 'on' | 'off' | 'mixed' | 'locked'
 type Category = (typeof notificationCategories)[number]
 
-const muted: CSSObject = {
+const muted = {
 	margin: 0,
 	color: colors.textMuted,
 	fontSize: typography.fontSize.sm,
 	lineHeight: 1.45,
-}
+} satisfies CSSObject
 
-const desktopGrid: CSSObject = {
+const desktopGrid = {
 	display: 'grid',
 	gridTemplateColumns: 'minmax(12rem, 1fr) repeat(4, 5.75rem)',
 	columnGap: spacing.xs,
 	alignItems: 'center',
 	[mq.tablet]: { display: 'none' },
-}
+} satisfies CSSObject
 
 const mobileStack: CSSObject = {
 	display: 'none',
@@ -99,10 +99,10 @@ const mobileChannelCss: CSSObject = {
 	minHeight: '2.75rem',
 }
 
-const rowCss: CSSObject = {
+const rowCss = {
 	padding: `${spacing.sm} 0`,
 	borderTop: `1px solid ${colors.borderSubtle}`,
-}
+} satisfies CSSObject
 
 const dateFormat = new Intl.DateTimeFormat('en-US', {
 	month: 'short',

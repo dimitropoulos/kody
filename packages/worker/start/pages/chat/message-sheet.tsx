@@ -66,13 +66,13 @@ export function useLongPress(onLongPress: () => void) {
 	}
 }
 
-const action: CSSObject = {
+const action = {
 	justifyContent: 'flex-start',
 	gap: spacing.md,
 	width: '100%',
 	minHeight: 48,
 	fontSize: '1rem',
-}
+} satisfies CSSObject
 
 /** What you can do with one message, for thumbs. */
 export function MessageSheet({

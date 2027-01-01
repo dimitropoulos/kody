@@ -144,10 +144,10 @@ const advancedOptionCss: CSSObject = {
 	cursor: 'pointer',
 }
 
-export const mutedCopyCss: CSSObject = {
+export const mutedCopyCss = {
 	margin: 0,
 	color: colors.textMuted,
-}
+} satisfies CSSObject
 
 export const listCss: CSSObject = {
 	listStyle: 'none',
@@ -172,7 +172,7 @@ export const rowCss: CSSObject = {
 	},
 }
 
-export const rowTextCss: CSSObject = {
+export const rowTextCss = {
 	display: 'grid',
 	gap: spacing.xs,
 	minWidth: 0,
@@ -181,7 +181,7 @@ export const rowTextCss: CSSObject = {
 		flex: '1 1 0%',
 		maxWidth: '100%',
 	},
-}
+} satisfies CSSObject
 
 export const rowNameCss: CSSObject = {
 	fontWeight: 650,

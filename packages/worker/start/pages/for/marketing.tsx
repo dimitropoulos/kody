@@ -118,12 +118,12 @@ const benchCss: CSSObject = {
 	objectFit: 'cover',
 	objectPosition: 'right center',
 }
-const stockCss: CSSObject = {
+const stockCss = {
 	background: sheet,
 	outline: '1px solid color-mix(in oklab, currentColor 9%, transparent)',
 	color: ink,
 	boxShadow: '0 1px 2px rgb(0 0 0 / .14), 0 14px 26px -18px rgb(0 0 0 / .5)',
-}
+} satisfies CSSObject
 const pageArtCss: CSSObject = {
 	...stockCss,
 	padding: u(8),
